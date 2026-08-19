@@ -116,5 +116,10 @@ O `offset` em `configuracoes.py` corrige a diferença entre a caixa de colisão
 
 ## Créditos
 
+Desenvolvido por [@JCsvg](https://github.com/JCsvg) para o
+[PET CODE — UEL](https://github.com/PET-CODE-UEL).
+
 Sprites do pacote *Fantasy Warrior*, distribuído em **Creative Commons Zero (CC-0)** —
 veja [`License.txt`](src/suporte/imagens/warrior/License.txt).
+
+Parte da coletânea [jogos-pet](../README.md).

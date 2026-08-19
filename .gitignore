@@ -1,0 +1,35 @@
+# --- Ambientes virtuais ---
+# Cada projeto tem o seu em <projeto>/.env (~44 MB cada). Nunca versionar:
+# quem clonar recria com `python3 -m venv .env`.
+.env/
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Build e distribuicao (PyInstaller) ---
+build/
+dist/
+*.egg-info/
+*.manifest
+
+# --- Windows ---
+# Metadados "mark of the web" que o Windows anexa a arquivos baixados.
+# Sao streams de 0 byte e aparecem em massa ao copiar arquivos do Windows para o WSL.
+*:Zone.Identifier
+Thumbs.db
+desktop.ini
+
+# --- macOS e Linux ---
+.DS_Store
+*~
+
+# --- Editores ---
+.vscode/
+.idea/
+*.swp

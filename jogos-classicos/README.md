@@ -109,7 +109,7 @@ Você vence ao empilhar todos os discos no terceiro pino. O mínimo possível é
 ## Estrutura
 
 ```
-olavo/
+jogos-classicos/
 ├── jogar.sh          # atalho para rodar (resolve venv + diretório)
 ├── requirements.txt
 ├── menu.py           # hub que abre os outros três
@@ -121,3 +121,10 @@ olavo/
 
 Cada jogo é um script independente e autocontido — todos rodam sozinhos, sem passar
 pelo menu.
+
+## Créditos
+
+Desenvolvido por [@Olavo266](https://github.com/Olavo266) para o
+[PET CODE — UEL](https://github.com/PET-CODE-UEL).
+
+Parte da coletânea [jogos-pet](../README.md).
